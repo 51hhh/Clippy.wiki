@@ -17,3 +17,8 @@
 - [性能基线](Performance-Baseline)
 - [验证方法论](Verification-Methodology)
 - [质量门禁](Quality-Gates)
+
+**编码规范**
+- [后端编码规范](Backend-Guidelines)
+- [前端编码规范](Frontend-Guidelines)
+- [工程思维指南](Engineering-Guides)
